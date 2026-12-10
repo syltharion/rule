@@ -1,6 +1,24 @@
-# 直连补充列表
-
-# 域名后缀匹配
 DOMAIN-SUFFIX,baidu.com
+# === GitHub 文件加速 / 反代站 ===
+DOMAIN-KEYWORD,gh-proxy
+DOMAIN-KEYWORD,ghproxy
+DOMAIN-SUFFIX,ghp.ci
+DOMAIN-SUFFIX,ghfast.top
+DOMAIN-SUFFIX,github.akams.cn
+DOMAIN-SUFFIX,moeyy.cn
+DOMAIN-SUFFIX,toolwa.com
+
+# === GitHub 网页 / Clone 镜像站 ===
+DOMAIN-SUFFIX,bgithub.xyz
+DOMAIN-SUFFIX,kkgithub.com
+DOMAIN-SUFFIX,gitclone.com
+DOMAIN-SUFFIX,github.ur1.fun
+DOMAIN-SUFFIX,fastgit.org
+
+# === 国内优化 CDN 镜像 ===
+DOMAIN,cdn.jsdmirror.com
+DOMAIN,testingcf.jsdelivr.net
+DOMAIN,fastly.jsdelivr.net
+
 
 
